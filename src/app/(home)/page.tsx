@@ -1,6 +1,5 @@
 
 import { DogBreed } from "@/interfaces/dogResponse";
-import { DogCard } from "@/modules/dogs/ui/components/dogCard";
 import { DogPageIndex } from "@/modules/dogs/ui/layout/doglayout";
 
 type Props = {
